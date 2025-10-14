@@ -2,7 +2,7 @@ export const educations = [
   {
     id: 1,
     title: "Bachelors in Computer Science Engineering",
-    duration: "2021 - Present",
+    duration: "2021 - 2025",
     institution: "Medicaps University, Indore",
   },
   {
@@ -16,5 +16,5 @@ export const educations = [
     title: "Secondary School Certificate",
     duration: "2018 - 2019",
     institution: "A.B.N Higher Secondary School",
-  }
-]
+  },
+];

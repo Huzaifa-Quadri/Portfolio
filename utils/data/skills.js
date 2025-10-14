@@ -1,24 +1,26 @@
 export const skillsData = [
-  'Git',
-  'Java',
-  'Flutter',
-  'Dart',
-  'Firebase',
-  'C',
-  'Python',
-  'MySQL',
-]
+  "Git",
+  "Java",
+  "Flutter",
+  "Dart",
+  "C",
+  "Python",
+  "MySQL",
+  "HTML",
+  "CSS",
+  "Javascript",
+  "React",
+];
 
 // Choose your skills from below. Make sure it's in the same format and spelled correctly.
 // Couldn't find the required skills? Raise an issue on github at https://github.com/hhhrrrttt222111/developer-portfolio/issues/new
-
 
 // AVAILABLE SKILLS
 
 /* 
   HTML
   CSS
-  JS 
+  Javascript 
   React
   Next JS
   Nuxt JS
